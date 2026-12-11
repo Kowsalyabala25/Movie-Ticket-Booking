@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #e11d48;
+  --brand-accent: #f59e0b;
+}
+
+@layer base {
+  body {
+    @apply bg-obsidian-950 text-slate-100 font-sans;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+}
+
+.glass-panel {
+  @apply bg-obsidian-900/80 backdrop-blur-xl border border-white/10 rounded-2xl;
+}
+
+.btn-brand {
+  background-color: var(--brand-primary);
+  @apply text-white font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 hover:brightness-110 active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.input-dark {
+  @apply w-full bg-obsidian-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-crimson-500 focus:ring-1 focus:ring-crimson-500 transition;
+}
